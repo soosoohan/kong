@@ -12,6 +12,7 @@ Worpuzz is a game where you explore a grid to find hidden words!
 (“Worpuzzmate”라는 이름은 “Word”와 “Puzzle“과 “mate“의 조합입니다.)  
 (The name “Worpuzzmate” is a combination of “Word”, “Puzzle” and “mate“.)
 
+
 ### 🔎 게임 방법 / How to Play
 
 - 격자 뒤에 행운의 네잎 토끼풀과  데이지와 숨겨진 단어가 있습니다!  
